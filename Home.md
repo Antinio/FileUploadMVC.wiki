@@ -1,5 +1,6 @@
-Welcome to the FileUploadMVC wiki!
+Welcome to the **FileUploadMVC** wiki!
 
-Start program: mvn jetty:run
+_Start program:_ mvn jetty:run
 
-Local address: http://localhost:8080/antinio/spring4upload/
+_Local address:_ http://localhost:8080/antinio/spring4upload/
+
